@@ -1,8 +1,8 @@
 {
   "name": "Follow_Mine",
-  "author": "Tobias",
+  "author": "Hofinga",
   "version_number": "1.0.0",
-  "website_url": "",
+  "website_url": "https://github.com/Tobias2888/UCH-FollowMine",
   "description": "New trap: a mine that wakes up when a player gets close, chases them and explodes.",
-  "dependencies": ["BepInEx-BepInExPack-5.4.2305", "Tobias-Prop_Library-1.0.0"]
+  "dependencies": ["BepInEx-BepInExPack-5.4.2305", "Hofinga-Prop_Library-1.0.0"]
 }
