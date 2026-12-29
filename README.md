@@ -28,3 +28,7 @@ Clone both repositories next to each other:
 
 The zip ends up in `dist/`. The build needs the game and an r2modman profile with BepInEx. If they are not in the default places, pass
 `-p:GameDir=...` and `-p:ProfileDir=...`, or set both in a `Directory.Build.props`.
+
+## License
+
+[MIT](LICENSE)
